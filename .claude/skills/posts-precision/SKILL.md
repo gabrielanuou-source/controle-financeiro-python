@@ -13,7 +13,8 @@ Quem usa é a equipe da clínica (gerência/recepção), não uma agência. Por 
 
 1. **Leia `references/perfil-marca.md`.** Lá estão serviços, tom de voz, público, cores, @, endereço e o responsável técnico. Se um campo ainda estiver como `[PREENCHER]`, use um marcador visível no texto (ex.: `[CRO do RT]`) em vez de inventar — dado errado em post de clínica gera problema no CRO e perda de confiança.
 2. **Leia `references/regras-cfo.md`** sempre que o post falar de tratamento, resultado, preço, condição de pagamento, antes/depois ou depoimento. São as regras que mais derrubam posts de clínica.
-3. Se o pedido for vago, **não trave com perguntas**: escolha o formato mais adequado (veja `references/formatos.md`), faça e diga em uma linha o que assumiu. Pergunte só quando faltar algo que muda o post inteiro (ex.: "qual dentista vai aparecer no vídeo?").
+3. **Leia `references/instagram.md`** — como o algoritmo distribui, SEO da legenda, limite de 5 hashtags, formatos, perfil, como programar (Meta Business Suite ou Picsart) e como medir.
+4. Se o pedido for vago, **não trave com perguntas**: escolha o formato mais adequado (veja `references/formatos.md`), faça e diga em uma linha o que assumiu. Pergunte só quando faltar algo que muda o post inteiro (ex.: "qual dentista vai aparecer no vídeo?").
 
 ## O que entregar (formato padrão)
 
@@ -31,10 +32,13 @@ Use exatamente esta estrutura, para a equipe se acostumar a achar cada parte no 
 <legenda pronta, com quebras de linha, emojis com moderação e CTA no final>
 
 ### Hashtags
-<8 a 15 hashtags: mistura de locais (cidade/bairro), de tema e da marca>
+<exatamente 5: 2 de tema + 2 locais + #PrecisionOdonto — o Instagram não aceita mais que 5>
 
 ### Sugestão visual
 <foto/vídeo a usar ou produzir; enquadramento; o que evitar>
+
+### Texto alternativo + localização
+<descrição da arte com a palavra-chave · marcar "Precision Centro Odontológico">
 
 ### ✅ Checagem CFO
 <2–4 linhas: o que foi conferido e qualquer ponto de atenção>
@@ -56,6 +60,8 @@ Distribua o conteúdo entre estes pilares (proporção aproximada num mês):
 | Institucional / estrutura | 15% | equipamentos, conforto, localização, horários |
 | Datas e engajamento | 10% | Dia do Dentista (25/10), Dia das Mães, enquetes, caixinha de perguntas |
 
+**Reels:** inclua pelo menos 1 Reel por semana (de preferência sobre implante) — é o formato que leva a clínica para quem ainda não a conhece. Veja `references/instagram.md` §2.
+
 ## Tom de voz
 
 - Acolhedor, seguro e claro — como a recepção atende bem ao telefone.
@@ -65,7 +71,7 @@ Distribua o conteúdo entre estes pilares (proporção aproximada num mês):
 
 ## Legenda — como montar
 
-1. **Gancho na 1ª linha** (é o que aparece antes do "mais"): pergunta ou fato curioso. Ex.: *"Sabia que o fio dental limpa 40% da superfície do dente que a escova não alcança?"*
+1. **Gancho + palavra-chave na 1ª linha** (é o que aparece antes do "mais" e o que a busca do Instagram mais pesa): pergunta ou fato curioso que já cite o tema como o paciente pesquisa — "implante dentário", "dentista em São José", "Kobrasol". Ex.: *"Sabia que o fio dental limpa 40% da superfície do dente que a escova não alcança?"*
 2. **Corpo**: 3–6 linhas curtas com a informação útil.
 3. **CTA**: uma ação só e clara — "Agende sua avaliação pelo WhatsApp (link na bio) 📲", "Salva pra lembrar depois", "Conta aqui nos comentários".
 4. **Rodapé obrigatório** (regra do CFO): nome da clínica + responsável técnico + CRO. Pegue de `perfil-marca.md`.
@@ -115,7 +121,7 @@ Para artes mais elaboradas (com foto, logo real, várias camadas), sugira montar
 - **Slide 5 —** Recomendação geral: a cada 6 meses (ou no intervalo que seu dentista indicar). 📅
 
 ### Legenda
-Faz quanto tempo da sua última limpeza? 🤔
+Faz quanto tempo da sua última limpeza dental? 🤔
 
 Mesmo com escovação caprichada, o tártaro se forma — e só sai com limpeza profissional.
 
@@ -123,10 +129,10 @@ Além de deixar o sorriso mais bonito ✨, a consulta de rotina ajuda a identifi
 
 📲 Agende sua avaliação pelo WhatsApp — link na bio.
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-[UF] [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 ### Hashtags
-#PrecisionOdonto #limpezadental #saudebucal #prevencao #dentista #sorrisosaudavel #odontologia #[cidade] #dentista[cidade]
+#limpezadental #prevencao #dentistasaojose #kobrasol #PrecisionOdonto
 
 ### Sugestão visual
 Fundo na cor principal da marca, texto grande; no slide 3, foto real do consultório (sem paciente identificável).

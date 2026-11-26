@@ -26,14 +26,15 @@
 1. Acesse **business.facebook.com** → **Planejador** (ou **Conteúdo**) → **Criar publicação**.
 2. Em "Publicar em", marque **Instagram e Facebook**.
 3. **Adicionar foto** → selecione as imagens. No carrossel, selecione os slides **na ordem** (slide-1, slide-2…).
-4. Cole a legenda (abaixo) e as hashtags.
-5. No botão azul, clique na setinha → **Programar** → escolha data e hora → **Programar**.
-6. Repita para cada post. Dá para conferir tudo depois em **Planejador** no modo calendário.
+4. Cole a legenda (abaixo) — já vem com as 5 hashtags (limite do Instagram).
+5. Em **Localização**, marque Precision Centro Odontológico; em **Configurações avançadas**, cole o texto alternativo indicado em cada post.
+6. No botão azul, clique na setinha → **Programar** → escolha data e hora → **Programar**.
+7. Repita para cada post. Dá para conferir tudo depois em **Planejador** no modo calendário.
 
 ---
 
 ## 01 · Ter 01/12 — Implante · Carrossel
-Perdeu um dente? Existe solução fixa. 🦷
+Perdeu um dente? O implante dentário é uma solução fixa — e você encontra aqui no Kobrasol, em São José. 🦷
 
 O implante substitui a raiz do dente perdido e, sobre ele, é instalada uma coroa feita sob medida para o seu sorriso.
 
@@ -44,12 +45,14 @@ O resultado: mais firmeza para mastigar, falar e sorrir — sem precisar remover
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#implantedentario #implantes #saojosesc #kobrasol #dentistasaojose #odontologia #sorriso #PrecisionOdonto
+#implantedentario #protesesobreimplante #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Perdeu um dente? Existe solução fixa." · *Localização:* Precision Centro Odontológico
 
 ## 02 · Qui 03/12 — Clínico geral · Imagem
-Quando foi sua última consulta? 🤔
+Quando foi sua última consulta com o dentista? 🤔 A avaliação de rotina e a limpeza dental são o primeiro passo de um sorriso saudável.
 
-A avaliação de rotina é o jeito mais simples de manter o sorriso saudável: limpeza, revisão e diagnóstico precoce — quando o tratamento costuma ser mais simples.
+Ela inclui limpeza, revisão e diagnóstico precoce — quando o tratamento costuma ser mais simples.
 
 A recomendação geral é a cada 6 meses, ou no intervalo que seu dentista indicar. 📅
 
@@ -57,10 +60,12 @@ A recomendação geral é a cada 6 meses, ou no intervalo que seu dentista indic
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#clinicogeral #prevencao #saudebucal #limpezadental #dentistasaojose #kobrasol #saojosesc #PrecisionOdonto
+#limpezadental #prevencao #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Todo sorriso saudável começa com uma avaliação." · *Localização:* Precision Centro Odontológico
 
 ## 03 · Sáb 05/12 — Implante · Carrossel
-Mitos e verdades sobre implantes 👇
+Implante dentário: mitos e verdades 👇
 
 Arraste para o lado e veja as respostas para as dúvidas que mais ouvimos no consultório.
 
@@ -70,10 +75,12 @@ Ficou com alguma pergunta? Deixe aqui nos comentários que a gente responde. �
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#implantedentario #mitoseverdades #implantes #dentistasaojose #saojosesc #kobrasol #odontologia #PrecisionOdonto
+#implantedentario #mitoseverdades #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Mitos e verdades". · *Localização:* Precision Centro Odontológico
 
 ## 04 · Ter 08/12 — Ortodontia · Carrossel
-Aparelho tem idade? 😁
+Aparelho ortodôntico tem idade? 😁
 
 Não! Cada vez mais adultos fazem tratamento ortodôntico — e os benefícios vão além da estética: dentes alinhados facilitam a higiene e equilibram a mordida.
 
@@ -81,7 +88,9 @@ Não! Cada vez mais adultos fazem tratamento ortodôntico — e os benefícios v
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#ortodontia #aparelhodental #ortodontiaadulto #sorrisoalinhado #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#ortodontia #aparelhoadulto #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Aparelho tem idade?" · *Localização:* Precision Centro Odontológico
 
 ## 05 · Qui 10/12 — Implante · Carrossel
 Como funciona o implante dentário? Em 3 etapas: 🦷
@@ -96,10 +105,12 @@ Cada caso tem seu tempo, definido no planejamento com o dentista.
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#implantedentario #implantes #comofunciona #odontologia #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#implantedentario #protesesobreimplante #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Como funciona o implante, em 3 etapas". · *Localização:* Precision Centro Odontológico
 
 ## 06 · Sáb 12/12 — Prótese · Imagem
-Função e naturalidade em cada detalhe. ✨
+Prótese dentária com função e naturalidade em cada detalhe. ✨
 
 Nossas próteses são planejadas para o seu sorriso e o seu dia a dia — para você comer, falar e sorrir com conforto.
 
@@ -107,10 +118,12 @@ Nossas próteses são planejadas para o seu sorriso e o seu dia a dia — para v
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#protesedentaria #protese #reabilitacaooral #sorriso #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#protesedentaria #reabilitacaooral #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Função e naturalidade em cada detalhe." · *Localização:* Precision Centro Odontológico
 
 ## 07 · Ter 15/12 — Endodontia · Carrossel
-Será que é canal? 🤔
+Tratamento de canal: será que é a sua hora? 🤔
 
 Alguns sinais merecem atenção: sensibilidade que demora a passar, dor ao mastigar, dente escurecido ou inchaço na gengiva.
 
@@ -120,10 +133,12 @@ Arraste para ver 👉 e, na dúvida, procure uma avaliação.
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#endodontia #tratamentodecanal #canal #saudebucal #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#tratamentodecanal #endodontia #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Sinais de que é hora de avaliar o canal". · *Localização:* Precision Centro Odontológico
 
 ## 08 · Qui 17/12 — Implante · Imagem
-Por que não adiar a reposição de um dente? 🦷
+Por que não adiar o implante dentário depois de perder um dente? 🦷
 
 Quando um dente é perdido, o osso daquela região tende a reabsorver e os dentes vizinhos podem se movimentar com o tempo.
 
@@ -133,10 +148,12 @@ Repor o dente é cuidar também do restante do sorriso.
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#implantedentario #implantes #saudebucal #odontologia #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#implantedentario #protesesobreimplante #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Repor um dente perdido é cuidar também dos dentes que ficaram." · *Localização:* Precision Centro Odontológico
 
 ## 09 · Sáb 19/12 — Implante + Prótese · Carrossel
-Prótese ou implante? Qual a diferença? 👇
+Prótese ou implante dentário? Qual a diferença? 👇
 
 A prótese removível se apoia na gengiva e nos dentes. A prótese sobre implante fica fixa no osso, com mais estabilidade.
 
@@ -146,10 +163,12 @@ A melhor opção depende do seu caso — e é isso que a avaliação mostra. �
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#implantedentario #protesedentaria #implantes #reabilitacaooral #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#implantedentario #protesedentaria #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Prótese ou implante?" · *Localização:* Precision Centro Odontológico
 
 ## 10 · Ter 22/12 — Ortodontia · Imagem
-Um sorriso alinhado é também um sorriso saudável. 😁
+Ortodontia: um sorriso alinhado é também um sorriso saudável. 😁
 
 Ortodontia para todas as idades, com acompanhamento próximo em cada etapa.
 
@@ -157,7 +176,9 @@ Ortodontia para todas as idades, com acompanhamento próximo em cada etapa.
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#ortodontia #aparelhodental #sorrisoalinhado #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#ortodontia #aparelhodental #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Um sorriso alinhado é também um sorriso saudável." · *Localização:* Precision Centro Odontológico
 
 ## 11 · Qui 24/12 — Natal · Imagem
 Que o seu Natal seja leve, cheio de sorrisos e boas companhias. 🎄✨
@@ -168,7 +189,9 @@ Com carinho, equipe Precision.
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#feliznatal #natal #PrecisionOdonto #saojosesc #kobrasol
+#feliznatal #saojosesc #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Que o seu Natal seja leve, cheio de sorrisos e boas companhias." · *Localização:* Precision Centro Odontológico
 
 ## 12 · Sáb 26/12 — Implante · Imagem
 Usa dentadura? Conheça a prótese fixa sobre implantes. 🦷
@@ -181,7 +204,9 @@ Comece 2027 com uma avaliação. 📅
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#implantedentario #protesefixa #dentadura #implantes #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
+#implantedentario #protesefixa #dentistasaojose #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Usa dentadura? Conheça a prótese fixa sobre implantes." · *Localização:* Precision Centro Odontológico
 
 ## 13 · Qui 31/12 — Ano-Novo · Imagem
 Que 2027 venha cheio de novos sorrisos! 🥂✨
@@ -190,4 +215,7 @@ Obrigado por confiar o seu sorriso à Precision. Um feliz Ano-Novo para você e 
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
-#feliz2027 #anonovo #PrecisionOdonto #saojosesc #kobrasol
+#feliz2027 #saojosesc #kobrasol #PrecisionOdonto
+
+*Texto alternativo:* Arte em tons de cinza da Precision Centro Odontológico com o título "Que 2027 venha cheio de novos sorrisos." · *Localização:* Precision Centro Odontológico
+
