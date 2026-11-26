@@ -1,0 +1,126 @@
+---
+name: posts-precision
+description: Cria posts completos para as redes sociais da Precision Centro Odontológico (Instagram, Facebook, Stories, Reels, carrossel e WhatsApp Status) — ideia, texto da arte, legenda, hashtags, chamada para ação e, quando pedido, a arte pronta em PNG. Já respeita as regras de publicidade do Código de Ética Odontológica (CFO). Use esta skill SEMPRE que alguém pedir post, legenda, carrossel, story, roteiro de reels, calendário de conteúdo, arte, campanha ou data comemorativa para a Precision, para a clínica odontológica ou para "o Instagram da clínica" — mesmo que a pessoa não diga a palavra "post".
+---
+
+# Posts — Precision Centro Odontológico
+
+Esta skill transforma um pedido curto ("faz um post sobre clareamento", "preciso de conteúdo pro Dia das Mães", "calendário de dezembro") em conteúdo pronto para publicar, no tom da clínica e dentro das regras de publicidade odontológica.
+
+Quem usa é a equipe da clínica (gerência/recepção), não uma agência. Por isso: entregue tudo pronto para copiar e colar, sem jargão de marketing, e com um exemplo concreto em vez de teoria.
+
+## Antes de escrever
+
+1. **Leia `references/perfil-marca.md`.** Lá estão serviços, tom de voz, público, cores, @, endereço e o responsável técnico. Se um campo ainda estiver como `[PREENCHER]`, use um marcador visível no texto (ex.: `[CRO do RT]`) em vez de inventar — dado errado em post de clínica gera problema no CRO e perda de confiança.
+2. **Leia `references/regras-cfo.md`** sempre que o post falar de tratamento, resultado, preço, condição de pagamento, antes/depois ou depoimento. São as regras que mais derrubam posts de clínica.
+3. Se o pedido for vago, **não trave com perguntas**: escolha o formato mais adequado (veja `references/formatos.md`), faça e diga em uma linha o que assumiu. Pergunte só quando faltar algo que muda o post inteiro (ex.: "qual dentista vai aparecer no vídeo?").
+
+## O que entregar (formato padrão)
+
+Use exatamente esta estrutura, para a equipe se acostumar a achar cada parte no mesmo lugar:
+
+```
+## 📌 Post: <tema> — <formato> (<rede>)
+
+**Objetivo:** <educar | gerar agendamento | engajar | institucional | data comemorativa>
+
+### Texto da arte
+<o que vai escrito na imagem; para carrossel, um bloco por slide: "Slide 1 — ...">
+
+### Legenda
+<legenda pronta, com quebras de linha, emojis com moderação e CTA no final>
+
+### Hashtags
+<8 a 15 hashtags: mistura de locais (cidade/bairro), de tema e da marca>
+
+### Sugestão visual
+<foto/vídeo a usar ou produzir; enquadramento; o que evitar>
+
+### ✅ Checagem CFO
+<2–4 linhas: o que foi conferido e qualquer ponto de atenção>
+```
+
+Para **reels/vídeo**, troque "Texto da arte" por **Roteiro** em cenas curtas (`Cena 1 (0–3s): ...`), com o gancho nos 3 primeiros segundos e o texto que aparece na tela.
+
+Para **calendário** (semana/mês), entregue primeiro uma tabela `Data | Tema | Formato | Objetivo` e depois os posts completos, um a um. Varie os pilares (veja abaixo) — um feed só de "agende já" cansa e perde alcance.
+
+## Pilares de conteúdo
+
+Distribua o conteúdo entre estes pilares (proporção aproximada num mês):
+
+| Pilar | % | Exemplos |
+|---|---|---|
+| Educação / dúvidas de paciente | 40% | "Clareamento deixa o dente sensível?", mitos e verdades, como escovar |
+| Bastidores e equipe | 20% | apresentação de dentista, esterilização, dia a dia da recepção |
+| Prova social (com autorização) | 15% | depoimento, antes/depois dentro da regra |
+| Institucional / estrutura | 15% | equipamentos, conforto, localização, horários |
+| Datas e engajamento | 10% | Dia do Dentista (25/10), Dia das Mães, enquetes, caixinha de perguntas |
+
+## Tom de voz
+
+- Acolhedor, seguro e claro — como a recepção atende bem ao telefone.
+- Fala com "você". Frases curtas. Explica termo técnico na primeira vez ("faceta — uma lâmina fininha colada na frente do dente").
+- Gera confiança, nunca medo: nada de imagens chocantes ou "se não tratar, vai perder o dente!".
+- Emojis: 2 a 5 por legenda, ligados ao tema (🦷 ✨ 😁 📅 📍). Sem exagero.
+
+## Legenda — como montar
+
+1. **Gancho na 1ª linha** (é o que aparece antes do "mais"): pergunta ou fato curioso. Ex.: *"Sabia que o fio dental limpa 40% da superfície do dente que a escova não alcança?"*
+2. **Corpo**: 3–6 linhas curtas com a informação útil.
+3. **CTA**: uma ação só e clara — "Agende sua avaliação pelo WhatsApp (link na bio) 📲", "Salva pra lembrar depois", "Conta aqui nos comentários".
+4. **Rodapé obrigatório** (regra do CFO): nome da clínica + responsável técnico + CRO. Pegue de `perfil-marca.md`.
+
+## Arte pronta (PNG)
+
+Se pedirem a imagem, use o gerador incluso — ele aplica as cores e o rodapé da marca automaticamente:
+
+```bash
+node <pasta-da-skill>/scripts/gerar_arte.js \
+  --titulo "Clareamento deixa o dente sensível?" \
+  --texto "Pode haver sensibilidade leve e passageira. O dentista ajusta o tratamento para o seu caso." \
+  --tag "Mitos e verdades" \
+  --formato feed \
+  --saida ./posts/clareamento.png
+```
+
+- `--formato`: `feed` (1080×1350), `quadrado` (1080×1080) ou `story` (1080×1920).
+- Cores, fonte, @ e rodapé vêm de `assets/marca.json` — altere lá, não no script.
+- Para carrossel, rode uma vez por slide (`slide-1.png`, `slide-2.png`...).
+- Depois de gerar, abra a imagem e confira se o texto coube e está legível. Títulos com mais de ~60 caracteres costumam ficar apertados — encurte.
+
+Para artes mais elaboradas (com foto, logo real, várias camadas), sugira montar no Canva usando o texto desta skill; se o conector do Canva estiver disponível, ofereça criar por lá.
+
+## Exemplo completo
+
+**Pedido:** "faz um post sobre a importância da limpeza a cada 6 meses"
+
+## 📌 Post: Limpeza a cada 6 meses — Carrossel (Instagram)
+
+**Objetivo:** educar e gerar agendamento
+
+### Texto da arte
+- **Slide 1 —** Faz quanto tempo da sua última limpeza? 🦷
+- **Slide 2 —** Mesmo escovando bem, forma-se tártaro: uma placa endurecida que a escova não remove.
+- **Slide 3 —** A limpeza profissional remove o tártaro, previne gengivite e mau hálito.
+- **Slide 4 —** Na consulta o dentista também confere cáries no início, quando o tratamento é mais simples.
+- **Slide 5 —** Recomendação geral: a cada 6 meses (ou no intervalo que seu dentista indicar). 📅
+
+### Legenda
+Faz quanto tempo da sua última limpeza? 🤔
+
+Mesmo com escovação caprichada, o tártaro se forma — e só sai com limpeza profissional.
+
+Além de deixar o sorriso mais bonito ✨, a consulta de rotina ajuda a identificar problemas logo no começo.
+
+📲 Agende sua avaliação pelo WhatsApp — link na bio.
+
+Precision Centro Odontológico | RT: [Nome do RT] – CRO-[UF] [nº]
+
+### Hashtags
+#PrecisionOdonto #limpezadental #saudebucal #prevencao #dentista #sorrisosaudavel #odontologia #[cidade] #dentista[cidade]
+
+### Sugestão visual
+Fundo na cor principal da marca, texto grande; no slide 3, foto real do consultório (sem paciente identificável).
+
+### ✅ Checagem CFO
+Sem preço, promoção ou promessa de resultado. "A cada 6 meses" vem acompanhado de "ou conforme indicação do dentista". Rodapé com RT e CRO presente.
