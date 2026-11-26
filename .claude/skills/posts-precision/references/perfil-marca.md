@@ -5,22 +5,27 @@
 ## Identificação
 - **Nome:** Precision Centro Odontológico
 - **Instagram:** @[PREENCHER]
-- **WhatsApp de agendamento:** [PREENCHER]
-- **Endereço / bairro / cidade:** [PREENCHER]
+- **Slogan:** Sorrisos com excelência, cuidados com precisão.
+- **WhatsApp de agendamento:** (48) 99672-0077
+- **Telefone fixo:** (48) 3241-4839
+- **Endereço:** Rua Adhemar da Silva, 766 – sala 2 · CEP 88101-090 · Kobrasol · São José/SC
 - **Horário de atendimento:** [PREENCHER]
 - **Responsável técnico (RT):** [PREENCHER nome] — CRO-[UF] [nº]
 - **Inscrição da clínica no CRO (EPAO):** [PREENCHER, se houver]
 
 ## Serviços oferecidos
+**Especialidades a divulgar:** clínico geral, implante, prótese, ortodontia, endodontia.
+**Prioridade comercial: IMPLANTE** (maior ticket) — em qualquer calendário, cerca de 40–45% dos posts devem ser sobre implante ou prótese sobre implante.
+
 Marque/edite conforme a clínica realmente faz:
-- [ ] Avaliação e limpeza (profilaxia)
+- [x] Avaliação e limpeza (profilaxia)
 - [ ] Clareamento dental
-- [ ] Restaurações
-- [ ] Tratamento de canal (endodontia)
+- [x] Restaurações
+- [x] Tratamento de canal (endodontia)
 - [ ] Extrações / cirurgia (siso)
-- [ ] Implantes
-- [ ] Próteses
-- [ ] Ortodontia (aparelho fixo / alinhadores)
+- [x] Implantes
+- [x] Próteses
+- [x] Ortodontia (aparelho fixo / alinhadores)
 - [ ] Facetas / lentes de contato dental
 - [ ] Odontopediatria
 - [ ] Harmonização orofacial
@@ -41,11 +46,13 @@ Marque/edite conforme a clínica realmente faz:
 - [PREENCHER — ex.: atendimento pontual, estrutura moderna, estacionamento, horário estendido]
 > Evite superlativos ("o melhor", "o único") — veja `regras-cfo.md`.
 
-## Identidade visual
-- **Cor principal:** [PREENCHER hex] (padrão provisório no `assets/marca.json`: #0E4D64)
-- **Cor de destaque:** [PREENCHER hex] (provisório: #C9A45C)
-- **Fonte:** [PREENCHER] (provisório: Montserrat)
-- **Logo:** guardar em `assets/logo.png` (opcional)
+## Identidade visual (definida a partir do cartão de visita)
+- **Cores:** cinza `#626365` (principal) e branco; cinza escuro `#4E4F52` para gradiente; off-white `#F3F2EF` para a versão clara.
+- **Estilo:** moderno, chique, minimalista — POUCA informação por arte (um título curto + no máximo 1–2 linhas de apoio). Muito espaço vazio.
+- **Fontes:** títulos em serifada fina (Cormorant Garamond, com uma palavra em itálico de destaque); textos em sans geométrica fina e espaçada (Josefin Sans), parecida com a do cartão.
+- **Logo:** `assets/logo-branco.png` (fundo cinza) e `assets/logo-escuro.png` (fundo claro).
+- **Elemento gráfico:** a curva do "sorriso" do logo, bem discreta no fundo.
+- Alternar posts escuros (cinza) e claros (off-white) no feed para criar ritmo.
 
 ## Palavras/assuntos a evitar
 - [PREENCHER — ex.: comparar com outras clínicas, falar de valores]

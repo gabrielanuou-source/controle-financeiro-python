@@ -1,9 +1,27 @@
 #!/usr/bin/env node
-// Gera uma arte PNG no padrão visual da Precision a partir de texto.
-// Uso: node gerar_arte.js --titulo "..." [--texto "..."] [--tag "..."] [--formato feed|quadrado|story] [--saida arquivo.png]
+// Gera artes PNG no padrão visual da Precision (cinza + branco, minimalista).
+//
+// Uma arte:
+//   node gerar_arte.js --titulo "Perdeu um *dente*?" --texto "..." --tag "Implantes" \
+//        [--estilo escuro|claro] [--formato feed|quadrado|story] --saida arte.png
+//
+// Vários posts / carrosséis de uma vez (recomendado):
+//   node gerar_arte.js --lote posts.json --pasta ./saida
+//
+// Formato do posts.json:
+// { "posts": [ { "id": "01-implante", "estilo": "escuro", "formato": "feed",
+//     "slides": [ {"tipo":"capa","tag":"Implantes","titulo":"Perdeu um *dente*?","texto":"..."},
+//                 {"tipo":"conteudo","num":"01","titulo":"...","texto":"..."},
+//                 {"tipo":"frase","titulo":"..."},
+//                 {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] } ] }
+// Use *palavra* no título para destacar em itálico.
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
+
+const RAIZ = path.join(__dirname, '..');
+const marca = JSON.parse(fs.readFileSync(path.join(RAIZ, 'assets', 'marca.json'), 'utf8'));
+const TAM = { feed: [1080, 1350], quadrado: [1080, 1080], story: [1080, 1920] };
 
 function args() {
   const a = process.argv.slice(2), o = {};
@@ -11,55 +29,111 @@ function args() {
   return o;
 }
 const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-
-const opt = args();
-if (!opt.titulo) { console.error('Informe pelo menos --titulo "..."'); process.exit(1); }
-const marca = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'assets', 'marca.json'), 'utf8'));
-const tamanhos = { feed: [1080, 1350], quadrado: [1080, 1080], story: [1080, 1920] };
-const [w, h] = tamanhos[opt.formato || 'feed'] || tamanhos.feed;
-const saida = path.resolve(opt.saida || 'post.png');
-const story = h === 1920;
-
-let logo = '';
-if (marca.logo) {
-  const p = path.join(__dirname, '..', 'assets', marca.logo);
-  if (fs.existsSync(p)) logo = `<img class="logo" src="data:image/png;base64,${fs.readFileSync(p).toString('base64')}">`;
+const realce = s => esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
+const logo64 = {};
+function logo(nome) {
+  if (!nome) return '';
+  if (!logo64[nome]) {
+    const p = path.join(RAIZ, 'assets', nome);
+    logo64[nome] = fs.existsSync(p) ? 'data:image/png;base64,' + fs.readFileSync(p).toString('base64') : '';
+  }
+  return logo64[nome];
 }
-const tamTitulo = opt.titulo.length > 60 ? 64 : opt.titulo.length > 35 ? 78 : 92;
 
-const html = `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=${encodeURIComponent(marca.fonte)}:wght@400;600;800&display=swap" rel="stylesheet">
+// Curva inspirada no "sorriso" do logo, usada como elemento decorativo discreto.
+const curva = cor => `<svg class="curva" viewBox="0 0 1000 300" preserveAspectRatio="none"><path d="M0 60 C 260 250, 700 260, 1000 0 C 720 300, 280 300, 0 60 Z" fill="${cor}"/></svg>`;
+
+function html(slide, { estilo, formato, idx, total }) {
+  const [w, h] = TAM[formato] || TAM.feed;
+  const escuro = estilo !== 'claro';
+  const fundo = escuro ? `radial-gradient(120% 90% at 20% 10%, ${marca.cor_principal} 0%, ${marca.cor_principal_escura} 100%)` : marca.cor_clara;
+  const txt = escuro ? marca.cor_texto_claro : marca.cor_texto_escuro;
+  const sub = escuro ? 'rgba(255,255,255,.72)' : 'rgba(58,59,61,.7)';
+  const linha = escuro ? 'rgba(255,255,255,.55)' : marca.cor_principal;
+  const lg = logo(escuro ? marca.logo_branco : marca.logo_escuro);
+  const story = h === 1920, pad = story ? '230px 96px' : '96px';
+  const t = slide.titulo || '';
+  const tam = slide.tipo === 'frase' ? (t.length > 70 ? 72 : 88) : (t.length > 55 ? 76 : t.length > 30 ? 92 : 112);
+  const contador = total > 1 ? `${String(idx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}` : '';
+
+  let meio;
+  if (slide.tipo === 'cta') {
+    meio = `<div class="meio centro">
+      ${lg ? `<img class="logo-grande" src="${lg}">` : `<h2>${esc(marca.nome)}</h2>`}
+      <div class="fio"></div>
+      <h1 style="font-size:84px">${realce(slide.titulo || 'Agende sua *avaliação*')}</h1>
+      <p class="contato">WhatsApp ${esc(marca.whatsapp)}</p>
+      <p class="mini">${esc(marca.endereco)}</p></div>`;
+  } else {
+    meio = `<div class="meio">
+      ${slide.num ? `<span class="num">${esc(slide.num)}</span>` : ''}
+      ${slide.tag ? `<span class="tag">${esc(slide.tag)}</span>` : ''}
+      <h1 style="font-size:${tam}px">${realce(t)}</h1>
+      ${slide.texto ? `<div class="fio"></div><p>${realce(slide.texto)}</p>` : ''}</div>`;
+  }
+  const topo = slide.tipo === 'cta' ? '<div class="topo"></div>' :
+    `<div class="topo">${lg ? `<img class="logo" src="${lg}">` : `<span>${esc(marca.nome)}</span>`}</div>`;
+
+  return `<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=${encodeURIComponent(marca.fonte_titulo)}:ital,wght@0,300;0,400;1,300;1,400&family=${encodeURIComponent(marca.fonte_texto)}:wght@300;400&display=swap" rel="stylesheet">
 <style>
 *{margin:0;box-sizing:border-box}
-body{width:${w}px;height:${h}px;font-family:'${marca.fonte}',Arial,sans-serif;background:${marca.cor_principal};color:${marca.cor_texto};
- display:flex;flex-direction:column;padding:${story ? '250px 90px' : '90px'};position:relative;overflow:hidden}
-body:before{content:"";position:absolute;right:-220px;top:-220px;width:620px;height:620px;border-radius:50%;border:70px solid ${marca.cor_destaque};opacity:.18}
-.topo{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:600;opacity:.9}
-.logo{height:80px}
-.meio{flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px}
-.tag{align-self:flex-start;background:${marca.cor_destaque};color:${marca.cor_principal};font-weight:800;font-size:30px;padding:12px 28px;border-radius:40px;text-transform:uppercase;letter-spacing:2px}
-h1{font-size:${tamTitulo}px;line-height:1.08;font-weight:800}
-.barra{width:120px;height:10px;background:${marca.cor_destaque};border-radius:5px}
-p{font-size:42px;line-height:1.35;font-weight:400;opacity:.95}
-.rodape{font-size:22px;opacity:.75;border-top:2px solid rgba(255,255,255,.25);padding-top:24px;display:flex;justify-content:space-between;gap:20px}
+body{width:${w}px;height:${h}px;background:${fundo};color:${txt};font-family:'${marca.fonte_texto}',sans-serif;font-weight:300;
+ display:flex;flex-direction:column;padding:${pad};position:relative;overflow:hidden}
+.curva{position:absolute;left:-10%;bottom:${story ? 120 : 40}px;width:120%;height:${Math.round(w * .32)}px;opacity:${escuro ? .07 : .06}}
+.topo{height:70px;display:flex;align-items:center}
+.logo{height:62px}
+.meio{flex:1;display:flex;flex-direction:column;justify-content:center;position:relative}
+.meio.centro{align-items:center;text-align:center}
+.tag,.num{font-size:24px;letter-spacing:9px;text-transform:uppercase;color:${sub};margin-bottom:44px}
+.num{font-family:'${marca.fonte_titulo}',serif;font-size:72px;letter-spacing:0;font-weight:300;margin-bottom:28px;opacity:.8}
+h1{font-family:'${marca.fonte_titulo}',serif;font-weight:300;line-height:1.04;letter-spacing:-.5px}
+h1 em{font-style:italic;font-weight:300}
+h2{font-family:'${marca.fonte_titulo}',serif;font-weight:300;font-size:60px}
+.fio{width:90px;height:2px;background:${linha};margin:52px 0 46px}
+.centro .fio{margin:56px auto 52px}
+p{font-size:34px;line-height:1.5;color:${sub};max-width:820px}
+.logo-grande{width:560px}
+.contato{margin-top:56px;font-size:32px;letter-spacing:3px;color:${txt}}
+.mini{margin-top:18px;font-size:23px;letter-spacing:1px}
+.rodape{display:flex;justify-content:space-between;font-size:20px;letter-spacing:6px;text-transform:uppercase;color:${sub}}
 </style></head><body>
-<div class="topo"><span>${esc(marca.nome)}</span>${logo}</div>
-<div class="meio">
- ${opt.tag ? `<span class="tag">${esc(opt.tag)}</span>` : ''}
- <h1>${esc(opt.titulo)}</h1><div class="barra"></div>
- ${opt.texto ? `<p>${esc(opt.texto)}</p>` : ''}
-</div>
-<div class="rodape"><span>${esc(marca.rodape)}</span><span>${esc(marca.instagram)}</span></div>
+${curva(txt)}
+${topo}
+${meio}
+<div class="rodape"><span>${esc(marca.rt_cro || marca.cidade)}</span><span>${contador}</span></div>
 </body></html>`;
+}
 
-(async () => {
-  const browser = await chromium.launch();
+async function renderizar(browser, slide, opts, saida) {
+  const [w, h] = TAM[opts.formato] || TAM.feed;
   const page = await browser.newPage({ viewport: { width: w, height: h } });
-  await page.setContent(html, { waitUntil: 'networkidle', timeout: 15000 }).catch(() => {});
-  await page.waitForTimeout(300);
-  const transborda = await page.evaluate(() => document.body.scrollHeight > window.innerHeight);
+  await page.setContent(html(slide, opts), { waitUntil: 'networkidle', timeout: 20000 }).catch(() => {});
+  await page.evaluate(() => document.fonts.ready);
+  const estoura = await page.evaluate(() => document.body.scrollHeight > window.innerHeight + 2);
   fs.mkdirSync(path.dirname(saida), { recursive: true });
   await page.screenshot({ path: saida });
+  await page.close();
+  console.log((estoura ? '⚠ TEXTO ESTOUROU — encurte: ' : '✓ ') + saida);
+}
+
+(async () => {
+  const o = args();
+  const browser = await chromium.launch();
+  if (o.lote) {
+    const spec = JSON.parse(fs.readFileSync(o.lote, 'utf8'));
+    const pasta = path.resolve(o.pasta || 'artes');
+    for (const post of spec.posts) {
+      const opts = { estilo: post.estilo || 'escuro', formato: post.formato || 'feed', total: post.slides.length };
+      for (let i = 0; i < post.slides.length; i++) {
+        const nome = post.slides.length > 1 ? `${post.id}/slide-${i + 1}.png` : `${post.id}.png`;
+        await renderizar(browser, post.slides[i], { ...opts, idx: i }, path.join(pasta, nome));
+      }
+    }
+  } else {
+    if (!o.titulo) { console.error('Use --titulo "..." ou --lote posts.json'); process.exit(1); }
+    await renderizar(browser, { tipo: o.tipo || 'capa', tag: o.tag, titulo: o.titulo, texto: o.texto },
+      { estilo: o.estilo || 'escuro', formato: o.formato || 'feed', idx: 0, total: 1 }, path.resolve(o.saida || 'arte.png'));
+  }
   await browser.close();
-  console.log('Arte salva em ' + saida + (transborda ? '\nATENÇÃO: o texto passou do tamanho da arte — encurte o título ou o texto.' : ''));
 })();

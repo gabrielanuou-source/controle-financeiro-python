@@ -1,0 +1,51 @@
+{ "posts": [
+ { "id": "01-implante-solucao-fixa", "estilo": "escuro", "slides": [
+   {"tipo":"capa","tag":"Implantes","titulo":"Perdeu um dente?\nExiste solução *fixa*."},
+   {"tipo":"conteudo","num":"01","titulo":"O implante substitui a *raiz*","texto":"Um pino de titânio integrado ao osso, que dá firmeza ao novo dente."},
+   {"tipo":"conteudo","num":"02","titulo":"Sobre ele, uma *coroa*","texto":"Feita sob medida para combinar com o seu sorriso."},
+   {"tipo":"conteudo","num":"03","titulo":"Para mastigar e sorrir com *confiança*","texto":"Sem precisar remover para limpar."},
+   {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] },
+ { "id": "02-clinico-geral-prevencao", "estilo": "claro", "slides": [
+   {"tipo":"capa","tag":"Clínica geral","titulo":"Todo sorriso saudável começa com uma *avaliação*.","texto":"Revisão e limpeza a cada 6 meses — ou conforme indicação do seu dentista."} ] },
+ { "id": "03-implante-mitos-verdades", "estilo": "escuro", "slides": [
+   {"tipo":"capa","tag":"Implantes","titulo":"Mitos e *verdades*"},
+   {"tipo":"conteudo","num":"01","titulo":"“Implante dói muito.”","texto":"O procedimento é feito com anestesia local, e o pós-operatório é acompanhado de perto pela equipe."},
+   {"tipo":"conteudo","num":"02","titulo":"“Depois de certa idade não pode.”","texto":"Não existe idade limite: o que define é a avaliação da saúde geral e do osso."},
+   {"tipo":"conteudo","num":"03","titulo":"“Precisa de cuidado *especial*.”","texto":"Escovação, fio dental e consultas de rotina — como nos dentes naturais."},
+   {"tipo":"cta","titulo":"Tire suas *dúvidas* com a gente"} ] },
+ { "id": "04-ortodontia-adultos", "estilo": "claro", "slides": [
+   {"tipo":"capa","tag":"Ortodontia","titulo":"Aparelho tem *idade*?"},
+   {"tipo":"conteudo","num":"01","titulo":"Não.","texto":"Cada vez mais adultos fazem tratamento ortodôntico."},
+   {"tipo":"conteudo","num":"02","titulo":"Mais que *estética*","texto":"Dentes alinhados facilitam a higiene e equilibram a mordida."},
+   {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] },
+ { "id": "05-implante-etapas", "estilo": "escuro", "slides": [
+   {"tipo":"capa","tag":"Implantes","titulo":"Como funciona o *implante*, em 3 etapas"},
+   {"tipo":"conteudo","num":"01","titulo":"Planejamento","texto":"Avaliação clínica e exames de imagem para entender o seu caso."},
+   {"tipo":"conteudo","num":"02","titulo":"Instalação","texto":"O implante é posicionado e o osso se integra a ele com o tempo."},
+   {"tipo":"conteudo","num":"03","titulo":"O novo *dente*","texto":"A prótese é instalada, devolvendo função e estética."},
+   {"tipo":"cta","titulo":"Seu sorriso, com *precisão*"} ] },
+ { "id": "06-protese-funcao-estetica", "estilo": "claro", "slides": [
+   {"tipo":"capa","tag":"Prótese","titulo":"Função e *naturalidade* em cada detalhe.","texto":"Próteses planejadas para o seu sorriso e o seu dia a dia."} ] },
+ { "id": "07-endodontia-sinais", "estilo": "escuro", "slides": [
+   {"tipo":"capa","tag":"Endodontia","titulo":"Sinais de que é hora de *avaliar* o canal"},
+   {"tipo":"conteudo","num":"01","titulo":"Sensibilidade *prolongada*","texto":"Ao quente ou ao frio, mesmo depois que o estímulo passa."},
+   {"tipo":"conteudo","num":"02","titulo":"Dor ao *mastigar*","texto":"Ou incômodo ao tocar o dente."},
+   {"tipo":"conteudo","num":"03","titulo":"Dente *escurecido*","texto":"Ou inchaço na gengiva próxima a ele."},
+   {"tipo":"cta","titulo":"Na dúvida, *avalie*"} ] },
+ { "id": "08-implante-nao-adiar", "estilo": "escuro", "slides": [
+   {"tipo":"frase","titulo":"Repor um dente perdido é cuidar também dos dentes que *ficaram*.","texto":"Sem a raiz, o osso tende a reabsorver e os dentes vizinhos podem se movimentar."} ] },
+ { "id": "09-protese-ou-implante", "estilo": "claro", "slides": [
+   {"tipo":"capa","tag":"Implante · Prótese","titulo":"Prótese ou *implante*?"},
+   {"tipo":"conteudo","num":"01","titulo":"Prótese *removível*","texto":"Apoiada na gengiva e nos dentes; é retirada para higienização."},
+   {"tipo":"conteudo","num":"02","titulo":"Prótese sobre *implante*","texto":"Fixa no osso, com mais estabilidade para mastigar e falar."},
+   {"tipo":"conteudo","num":"03","titulo":"A melhor opção é a *sua*","texto":"Quem indica é a avaliação, de acordo com o seu caso."},
+   {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] },
+ { "id": "10-ortodontia-mordida", "estilo": "escuro", "slides": [
+   {"tipo":"capa","tag":"Ortodontia","titulo":"Um sorriso alinhado é também um sorriso *saudável*.","texto":"Ortodontia para todas as idades."} ] },
+ { "id": "11-natal", "estilo": "claro", "slides": [
+   {"tipo":"frase","titulo":"Que o seu Natal seja leve, cheio de *sorrisos* e boas companhias.","texto":"Feliz Natal! — Equipe Precision"} ] },
+ { "id": "12-implante-protese-fixa", "estilo": "escuro", "slides": [
+   {"tipo":"capa","tag":"Implantes","titulo":"Usa dentadura?\nConheça a prótese *fixa* sobre implantes.","texto":"Mais firmeza para comer, falar e sorrir."} ] },
+ { "id": "13-ano-novo", "estilo": "escuro", "slides": [
+   {"tipo":"frase","titulo":"Que 2027 venha cheio de novos *sorrisos*.","texto":"Obrigado por confiar o seu sorriso à Precision."} ] }
+]}

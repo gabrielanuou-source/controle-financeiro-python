@@ -72,21 +72,30 @@ Distribua o conteúdo entre estes pilares (proporção aproximada num mês):
 
 ## Arte pronta (PNG)
 
-Se pedirem a imagem, use o gerador incluso — ele aplica as cores e o rodapé da marca automaticamente:
+A identidade visual da Precision é cinza + branco, minimalista e chique: título curto em serifa fina, uma palavra em *itálico*, no máximo 1–2 linhas de apoio. Resista à tentação de encher a arte — a explicação vai na legenda.
+
+Para um calendário ou vários posts, monte um `posts.json` e gere tudo de uma vez:
 
 ```bash
-node <pasta-da-skill>/scripts/gerar_arte.js \
-  --titulo "Clareamento deixa o dente sensível?" \
-  --texto "Pode haver sensibilidade leve e passageira. O dentista ajusta o tratamento para o seu caso." \
-  --tag "Mitos e verdades" \
-  --formato feed \
-  --saida ./posts/clareamento.png
+node <pasta-da-skill>/scripts/gerar_arte.js --lote posts.json --pasta ./artes
 ```
 
-- `--formato`: `feed` (1080×1350), `quadrado` (1080×1080) ou `story` (1080×1920).
-- Cores, fonte, @ e rodapé vêm de `assets/marca.json` — altere lá, não no script.
-- Para carrossel, rode uma vez por slide (`slide-1.png`, `slide-2.png`...).
-- Depois de gerar, abra a imagem e confira se o texto coube e está legível. Títulos com mais de ~60 caracteres costumam ficar apertados — encurte.
+```json
+{ "posts": [ { "id": "01-implante", "estilo": "escuro", "formato": "feed",
+  "slides": [ {"tipo":"capa","tag":"Implantes","titulo":"Perdeu um dente?
+Existe solução *fixa*."},
+              {"tipo":"conteudo","num":"01","titulo":"O implante substitui a *raiz*","texto":"Frase curta de apoio."},
+              {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] } ] }
+```
+
+- `tipo`: `capa` (tag + título), `conteudo` (número + título + apoio), `frase` (frase de impacto), `cta` (logo grande + WhatsApp + endereço — use como último slide de carrossel).
+- `estilo`: `escuro` (fundo cinza) ou `claro` (off-white). Alterne no calendário.
+- `formato`: `feed` (1080×1350), `quadrado` ou `story` (1080×1920).
+- Uma arte avulsa: `--titulo "..." --texto "..." --tag "..." --estilo claro --saida arte.png`.
+- Cores, fontes, logos e contatos ficam em `assets/marca.json`. Quando o RT/CRO for informado, preencha `rt_cro` lá para ele aparecer no rodapé das artes.
+- O script avisa "TEXTO ESTOUROU" se não couber. Depois de gerar, monte uma folha de amostra e olhe as imagens antes de entregar.
+
+Para calendário, entregue também um `CALENDARIO.md` com tabela (data, horário, especialidade, formato, arquivo), as legendas completas e o passo a passo de programação no Meta Business Suite. Confira se o texto combina com a data de publicação (ex.: post de 31/12 não diz "o ano chegou").
 
 Para artes mais elaboradas (com foto, logo real, várias camadas), sugira montar no Canva usando o texto desta skill; se o conector do Canva estiver disponível, ofereça criar por lá.
 

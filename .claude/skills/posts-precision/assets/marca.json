@@ -1,11 +1,19 @@
 {
   "nome": "Precision Centro Odontológico",
-  "instagram": "@[instagram_da_clinica]",
-  "rodape": "Precision Centro Odontológico | RT: [Nome do RT] – CRO-[UF] [nº]",
-  "cor_principal": "#0E4D64",
-  "cor_destaque": "#C9A45C",
-  "cor_texto": "#FFFFFF",
-  "cor_fundo_claro": "#F4F8F9",
-  "fonte": "Montserrat",
-  "logo": ""
+  "slogan": "Sorrisos com excelência, cuidados com precisão.",
+  "instagram": "",
+  "whatsapp": "(48) 99672-0077",
+  "telefone": "(48) 3241-4839",
+  "endereco": "Rua Adhemar da Silva, 766 – sala 2 · Kobrasol · São José/SC",
+  "cidade": "Kobrasol · São José — SC",
+  "rt_cro": "",
+  "cor_principal": "#626365",
+  "cor_principal_escura": "#4E4F52",
+  "cor_clara": "#F3F2EF",
+  "cor_texto_claro": "#FFFFFF",
+  "cor_texto_escuro": "#3A3B3D",
+  "fonte_titulo": "Cormorant Garamond",
+  "fonte_texto": "Josefin Sans",
+  "logo_branco": "logo-branco.png",
+  "logo_escuro": "logo-escuro.png"
 }
