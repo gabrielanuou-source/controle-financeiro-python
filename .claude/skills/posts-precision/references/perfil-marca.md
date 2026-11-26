@@ -10,7 +10,7 @@
 - **Telefone fixo:** (48) 3241-4839
 - **Endereço:** Rua Adhemar da Silva, 766 – sala 2 · CEP 88101-090 · Kobrasol · São José/SC
 - **Horário de atendimento:** [PREENCHER]
-- **Responsável técnico (RT):** [PREENCHER nome] — CRO-[UF] [nº]
+- **Responsável técnico (RT):** Dyrceu Werlich — CRO-SC 6912
 - **Inscrição da clínica no CRO (EPAO):** [PREENCHER, se houver]
 
 ## Serviços oferecidos

@@ -19,7 +19,6 @@
 | 12 | Sáb 26/12 10h | Implante | Imagem | `artes/12-implante-protese-fixa.png` |
 | 13 | Qui 31/12 10h | Ano-Novo | Imagem | `artes/13-ano-novo.png` |
 
-> ⚠️ **Antes de programar:** troque `[Nome do RT] – CRO-SC [nº]` em todas as legendas pelo nome do responsável técnico e o número do CRO. O Código de Ética Odontológica exige essa informação na publicidade.
 
 ---
 
@@ -43,7 +42,7 @@ O resultado: mais firmeza para mastigar, falar e sorrir — sem precisar remover
 📲 Agende sua avaliação: (48) 99672-0077
 📍 Kobrasol · São José/SC
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #implantedentario #implantes #saojosesc #kobrasol #dentistasaojose #odontologia #sorriso #PrecisionOdonto
 
@@ -56,7 +55,7 @@ A recomendação geral é a cada 6 meses, ou no intervalo que seu dentista indic
 
 📲 (48) 99672-0077 · Kobrasol, São José/SC
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #clinicogeral #prevencao #saudebucal #limpezadental #dentistasaojose #kobrasol #saojosesc #PrecisionOdonto
 
@@ -69,7 +68,7 @@ Ficou com alguma pergunta? Deixe aqui nos comentários que a gente responde. �
 
 📲 Agende sua avaliação: (48) 99672-0077
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #implantedentario #mitoseverdades #implantes #dentistasaojose #saojosesc #kobrasol #odontologia #PrecisionOdonto
 
@@ -80,7 +79,7 @@ Não! Cada vez mais adultos fazem tratamento ortodôntico — e os benefícios v
 
 📲 Agende sua avaliação: (48) 99672-0077
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #ortodontia #aparelhodental #ortodontiaadulto #sorrisoalinhado #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -95,7 +94,7 @@ Cada caso tem seu tempo, definido no planejamento com o dentista.
 
 📲 (48) 99672-0077 · Kobrasol, São José/SC
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #implantedentario #implantes #comofunciona #odontologia #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -106,7 +105,7 @@ Nossas próteses são planejadas para o seu sorriso e o seu dia a dia — para v
 
 📲 Agende sua avaliação: (48) 99672-0077
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #protesedentaria #protese #reabilitacaooral #sorriso #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -119,7 +118,7 @@ Arraste para ver 👉 e, na dúvida, procure uma avaliação.
 
 📲 (48) 99672-0077
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #endodontia #tratamentodecanal #canal #saudebucal #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -132,7 +131,7 @@ Repor o dente é cuidar também do restante do sorriso.
 
 📲 Agende sua avaliação: (48) 99672-0077
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #implantedentario #implantes #saudebucal #odontologia #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -145,7 +144,7 @@ A melhor opção depende do seu caso — e é isso que a avaliação mostra. �
 
 📲 (48) 99672-0077 · Kobrasol, São José/SC
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #implantedentario #protesedentaria #implantes #reabilitacaooral #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -156,7 +155,7 @@ Ortodontia para todas as idades, com acompanhamento próximo em cada etapa.
 
 📲 Agende sua avaliação: (48) 99672-0077
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #ortodontia #aparelhodental #sorrisoalinhado #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -167,7 +166,7 @@ Obrigado por fazer parte da nossa história este ano.
 
 Com carinho, equipe Precision.
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #feliznatal #natal #PrecisionOdonto #saojosesc #kobrasol
 
@@ -180,7 +179,7 @@ Comece 2027 com uma avaliação. 📅
 
 📲 (48) 99672-0077 · Kobrasol, São José/SC
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #implantedentario #protesefixa #dentadura #implantes #dentistasaojose #saojosesc #kobrasol #PrecisionOdonto
 
@@ -189,6 +188,6 @@ Que 2027 venha cheio de novos sorrisos! 🥂✨
 
 Obrigado por confiar o seu sorriso à Precision. Um feliz Ano-Novo para você e sua família!
 
-Precision Centro Odontológico | RT: [Nome do RT] – CRO-SC [nº]
+Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
 #feliz2027 #anonovo #PrecisionOdonto #saojosesc #kobrasol
