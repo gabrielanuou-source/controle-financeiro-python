@@ -4,7 +4,7 @@
 
 ## Identificação
 - **Nome:** Precision Centro Odontológico
-- **Instagram:** @[PREENCHER]
+- **Instagram:** @precisioncentroodontologico
 - **Slogan:** Sorrisos com excelência, cuidados com precisão.
 - **WhatsApp de agendamento:** (48) 99672-0077
 - **Telefone fixo:** (48) 3241-4839

@@ -63,7 +63,8 @@ function html(slide, { estilo, formato, idx, total }) {
       <div class="fio"></div>
       <h1 style="font-size:84px">${realce(slide.titulo || 'Agende sua *avaliação*')}</h1>
       <p class="contato">WhatsApp ${esc(marca.whatsapp)}</p>
-      <p class="mini">${esc(marca.endereco)}</p></div>`;
+      <p class="mini">${esc(marca.endereco)}</p>
+      ${marca.instagram ? `<p class="mini">${esc(marca.instagram)}</p>` : ''}</div>`;
   } else {
     meio = `<div class="meio">
       ${slide.num ? `<span class="num">${esc(slide.num)}</span>` : ''}
