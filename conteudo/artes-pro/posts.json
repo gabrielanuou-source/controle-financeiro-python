@@ -1,0 +1,176 @@
+{
+ "posts": [
+  {
+   "id": "feed-1-volte-a-sorrir",
+   "estilo": "pro",
+   "formato": "feed",
+   "slides": [
+    {
+     "layout": "lado",
+     "imagem": "../imagens/implante-3d.jpg",
+     "foco": "75% center",
+     "tag": "Implante dentário",
+     "titulo": "Volte a *sorrir* com confiança",
+     "lista": [
+      {
+       "icone": "dente",
+       "texto": "Mais segurança\npara mastigar"
+      },
+      {
+       "icone": "sorriso",
+       "texto": "Aparência natural"
+      },
+      {
+       "icone": "escudo",
+       "texto": "Solução fixa"
+      }
+     ],
+     "botao": "Agende sua *avaliação*"
+    }
+   ]
+  },
+  {
+   "id": "feed-2-beneficios-implante",
+   "estilo": "pro",
+   "formato": "feed",
+   "slides": [
+    {
+     "layout": "etiquetas",
+     "imagem": "../imagens/implante-3d.jpg",
+     "foco": "85% 100%",
+     "tag": "Implantes",
+     "titulo": "Conheça os benefícios do *implante*",
+     "etiquetas": [
+      {
+       "texto": "Estética natural",
+       "x": 24,
+       "y": 56
+      },
+      {
+       "texto": "Preserva o osso",
+       "x": 24,
+       "y": 68
+      },
+      {
+       "texto": "Firmeza ao mastigar",
+       "x": 27,
+       "y": 80
+      },
+      {
+       "texto": "Conforto no dia a dia",
+       "x": 74,
+       "y": 88
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feed-3-atendimento",
+   "estilo": "pro",
+   "formato": "feed",
+   "slides": [
+    {
+     "layout": "moldura",
+     "imagem": "../imagens/real-atendimento.jpg",
+     "foco": "center 30%",
+     "tag": "Kobrasol · São José",
+     "titulo": "Seu sorriso merece *precisão*",
+     "botao": "Agende sua *avaliação*"
+    }
+   ]
+  },
+  {
+   "id": "feed-4-conheca-a-precision",
+   "estilo": "pro",
+   "formato": "feed",
+   "slides": [
+    {
+     "layout": "moldura",
+     "imagem": "../imagens/real-fachada.jpg",
+     "foco": "center",
+     "tag": "Kobrasol · São José",
+     "titulo": "Venha conhecer a *Precision*",
+     "texto": "Rua Adhemar da Silva, 766 – sala 2"
+    },
+    {
+     "layout": "moldura",
+     "imagem": "../imagens/real-recepcao.jpg",
+     "foco": "center 55%",
+     "tag": "Recepção",
+     "titulo": "Pensado para o seu *conforto*"
+    },
+    {
+     "layout": "moldura",
+     "imagem": "../imagens/real-consultorio.jpg",
+     "foco": "center 40%",
+     "tag": "Consultório",
+     "titulo": "Tudo para o seu *sorriso*"
+    },
+    {
+     "layout": "cta",
+     "titulo": "Agende sua *avaliação*"
+    }
+   ]
+  },
+  {
+   "id": "story-1-solucao-fixa",
+   "estilo": "pro",
+   "formato": "story",
+   "slides": [
+    {
+     "layout": "lado",
+     "imagem": "../imagens/implante-3d.jpg",
+     "foco": "80% center",
+     "tag": "Implante dentário",
+     "titulo": "Perdeu um dente?\nExiste solução *fixa*",
+     "texto": "Converse com a nossa equipe.",
+     "botao": "Agende pelo *WhatsApp*"
+    }
+   ]
+  },
+  {
+   "id": "story-2-beneficios",
+   "estilo": "pro",
+   "formato": "story",
+   "slides": [
+    {
+     "layout": "lado",
+     "imagem": "../imagens/implante-3d.jpg",
+     "foco": "80% center",
+     "tag": "Implantes",
+     "titulo": "Por que escolher o *implante?*",
+     "lista": [
+      {
+       "icone": "dente",
+       "texto": "Mais segurança\npara mastigar"
+      },
+      {
+       "icone": "osso",
+       "texto": "Ajuda a preservar\no osso"
+      },
+      {
+       "icone": "sorriso",
+       "texto": "Aparência natural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "story-3-esperamos-voce",
+   "estilo": "pro",
+   "formato": "story",
+   "slides": [
+    {
+     "layout": "moldura",
+     "imagem": "../imagens/real-recepcao.jpg",
+     "foco": "center 55%",
+     "tag": "Kobrasol · São José",
+     "titulo": "Esperamos por *você*",
+     "botao": "Agende pelo *WhatsApp*"
+    }
+   ]
+  }
+ ]
+}

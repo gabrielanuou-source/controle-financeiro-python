@@ -66,8 +66,8 @@ function html(slide, { estilo, formato, idx, total, base }) {
   const [w, h] = TAM[formato] || TAM.feed;
   const escuro = estilo !== 'claro';
   const fundo = escuro ? `radial-gradient(120% 90% at 20% 10%, ${marca.cor_principal} 0%, ${marca.cor_principal_escura} 100%)` : marca.cor_clara;
-  const txt = escuro ? marca.cor_texto_claro : marca.cor_texto_escuro;
-  const sub = escuro ? 'rgba(255,255,255,.72)' : 'rgba(58,59,61,.7)';
+  const txt = escuro ? marca.cor_texto_claro : marca.cor_principal_escura;
+  const sub = escuro ? 'rgba(255,255,255,.72)' : marca.cor_principal;
   const linha = escuro ? 'rgba(255,255,255,.55)' : marca.cor_principal;
   const lg = logo(escuro ? marca.logo_branco : marca.logo_escuro);
   const story = h === 1920, pad = story ? '230px 96px' : '96px';
@@ -77,13 +77,15 @@ function html(slide, { estilo, formato, idx, total, base }) {
 
   const foto = imagem64(slide.imagem, base);
   const veu = slide.veu || 'esquerda';
-  const corVeu = escuro ? marca.cor_principal_escura : marca.cor_clara;
-  const gradVeu = { esquerda: `linear-gradient(90deg, ${corVeu} 0%, ${corVeu}F2 34%, ${corVeu}00 68%)`,
-    baixo: `linear-gradient(0deg, ${corVeu} 0%, ${corVeu}EE 38%, ${corVeu}00 70%)`,
-    cima: `linear-gradient(180deg, ${corVeu} 0%, ${corVeu}EE 34%, ${corVeu}00 62%)`, nenhum: 'none' }[veu];
+  const corVeu = escuro ? marca.cor_principal_escura : '#FFFFFF';
+  // Claro: véu branco suave (a foto mantém as cores); escuro: véu cinza da marca.
+  const a = escuro ? ['', 'F2', 'EE', 'EE'] : ['F0', 'D9', 'D9', 'D9'];
+  const gradVeu = { esquerda: `linear-gradient(90deg, ${corVeu}${a[0]} 0%, ${corVeu}${a[1]} ${escuro ? 34 : 26}%, ${corVeu}00 ${escuro ? 68 : 56}%)`,
+    baixo: escuro ? `linear-gradient(0deg, ${corVeu} 0%, ${corVeu}EE 38%, ${corVeu}00 70%)` : `linear-gradient(0deg, #FFFFFFFA 0%, #FFFFFFF2 34%, #FFFFFF00 58%)`,
+    cima: escuro ? `linear-gradient(180deg, ${corVeu} 0%, ${corVeu}EE 34%, ${corVeu}00 62%)` : `linear-gradient(180deg, #FFFFFFF5 0%, #FFFFFFE6 ${h === 1920 ? 30 : 26}%, #FFFFFF00 ${h === 1920 ? 48 : 50}%)`, nenhum: 'none' }[veu];
   const filtro = slide.filtro === 'pb' ? 'filter:grayscale(1) contrast(1.06) brightness(1.03);' : '';
   const moldura = foto && slide.moldura;
-  const camadaFoto = foto && !moldura ? `<div class="foto" style="background-image:url('${foto}');background-position:${slide.foco || 'center'};${filtro}"></div><div class="veu" style="background:${gradVeu}"></div><div class="veu" style="background:linear-gradient(180deg, ${corVeu}${escuro ? 'D9' : 'CC'} 0%, ${corVeu}00 ${h === 1920 ? 16 : 20}%)"></div>` : '';
+  const camadaFoto = foto && !moldura ? `<div class="foto" style="background-image:url('${foto}');background-position:${slide.foco || 'center'};${filtro}"></div><div class="veu" style="background:${gradVeu}"></div><div class="veu" style="background:linear-gradient(180deg, ${corVeu}${escuro ? 'D9' : 'B3'} 0%, ${corVeu}00 ${h === 1920 ? 14 : 17}%)"></div>${escuro ? '' : `<div class="veu" style="background:linear-gradient(0deg, #FFFFFFE6 0%, #FFFFFF00 ${h === 1920 ? 12 : 14}%)"></div>`}` : '';
   const lista = (slide.lista || []).map(it => {
     const [ic, tx] = typeof it === 'string' ? ['check', it] : [it.icone, it.texto];
     return `<li><span class="ic">${icone(ic)}</span><span>${realce(tx)}</span></li>`;
@@ -158,13 +160,13 @@ p{font-size:34px;line-height:1.5;color:${sub};max-width:820px}
 .lista li{display:flex;align-items:center;gap:22px;font-size:28px;line-height:1.3;color:${txt}}
 .lista .ic{flex:none;width:66px;height:66px;border-radius:50%;border:1.5px solid ${linha};display:flex;align-items:center;justify-content:center}
 .botao{margin-top:54px;align-self:flex-start;display:flex;align-items:center;gap:22px;padding:22px 40px 22px 30px;border-radius:60px;
- background:${escuro ? '#FFFFFF' : marca.cor_principal};color:${escuro ? marca.cor_principal_escura : '#FFFFFF'};font-size:28px;letter-spacing:1px}
+ background:#FFFFFF;color:${escuro ? marca.cor_principal_escura : marca.cor_principal};font-size:28px;letter-spacing:1px;${escuro ? '' : `border:2px solid ${marca.cor_principal};box-shadow:0 10px 30px rgba(0,0,0,.08)`}}
 .botao em{font-style:normal;font-weight:400}
 .bic{display:flex;padding-right:22px;border-right:1.5px solid currentColor}
 .etq{position:absolute;z-index:3;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;white-space:nowrap;
- padding:16px 32px 16px 20px;border-radius:40px;font-size:28px;letter-spacing:1px;color:#fff;
- background:rgba(78,79,82,.72);border:1.5px solid rgba(255,255,255,.75);backdrop-filter:blur(6px)}
-.etq i{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.25)}
+ padding:16px 32px 16px 20px;border-radius:40px;font-size:28px;letter-spacing:1px;
+ color:${escuro ? '#fff' : marca.cor_principal};background:${escuro ? 'rgba(78,79,82,.72)' : 'rgba(255,255,255,.88)'};border:1.5px solid ${escuro ? 'rgba(255,255,255,.75)' : marca.cor_principal};backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.etq i{width:12px;height:12px;border-radius:50%;background:currentColor;box-shadow:0 0 0 6px rgba(98,99,101,.18)}
 .rodape{display:flex;justify-content:space-between;font-size:20px;letter-spacing:6px;text-transform:uppercase;color:${sub}}
 </style></head><body>
 ${camadaFoto}
@@ -175,10 +177,111 @@ ${meio}
 </body></html>`;
 }
 
+
+// ===================== ESTILO "PRO" =====================
+// Inspirado em posts de clínicas de alto padrão: fundo branco, imagem grande com cores originais,
+// título em sans-serif fino + palavra-chave grande em negrito na cor da marca, botão preenchido,
+// ícones, etiquetas e detalhes gráficos (curvas e pontos) na cor da marca.
+function htmlPro(slide, { formato, idx, total, base }) {
+  const [w, h] = TAM[formato] || TAM.feed;
+  const story = h === 1920;
+  const C = marca.cor_principal, CE = marca.cor_principal_escura;
+  const foto = imagem64(slide.imagem, base);
+  const lg = logo(marca.logo_escuro), lgB = logo(marca.logo_branco);
+  const t = slide.titulo || '';
+  const titulo = esc(t).replace(/\*(.+?)\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
+  const layout = slide.layout || (slide.tipo === 'cta' ? 'cta' : slide.moldura ? 'moldura' : slide.etiquetas ? 'etiquetas' : 'lado');
+  const lista = (slide.lista || []).map(it => {
+    const [ic, tx] = typeof it === 'string' ? ['check', it] : [it.icone, it.texto];
+    return `<li><span class="ic">${icone(ic, 38)}</span><span>${realce(tx)}</span></li>`; }).join('');
+  const botao = slide.botao ? `<div class="botao"><span class="bic">${icone('calendario', 40)}</span><span>${realce(slide.botao)}</span></div>` : '';
+  const tag = slide.tag ? `<span class="tag">${esc(slide.tag)}</span>` : '';
+  const pad = story ? 90 : 80, topo = story ? 210 : 80;
+  const etq = (slide.etiquetas || []).map(e => `<div class="etq" style="left:${e.x}%;top:${e.y}%"><i></i>${esc(e.texto)}</div>`).join('');
+  const contador = total > 1 ? `${String(idx + 1).padStart(2, '0')}/${String(total).padStart(2, '0')}` : '';
+
+  let corpo = '';
+  if (layout === 'lado') {
+    corpo = `<div class="img lado" style="background-image:url('${foto}');background-position:${slide.foco || 'right center'}"></div>
+      <div class="veu" style="background:linear-gradient(90deg,#fff 0%,#fffffff2 ${story ? 40 : 36}%,#fff0 ${story ? 70 : 62}%)"></div>
+      <div class="col" style="width:${story ? 70 : 56}%">${tag}<h1>${titulo}</h1><div class="fio"></div>
+        ${slide.texto ? `<p>${realce(slide.texto)}</p>` : ''}${lista ? `<ul>${lista}</ul>` : ''}${botao}</div>`;
+  } else if (layout === 'etiquetas') {
+    corpo = `<div class="img" style="background-image:url('${foto}');background-position:${slide.foco || 'center bottom'}"></div>
+      <div class="veu" style="background:linear-gradient(180deg,#fff 0%,#fffffff0 ${story ? 30 : 27}%,#fff0 ${story ? 46 : 45}%)"></div>
+      <div class="col centro">${tag}<h1>${titulo}</h1></div>${etq}`;
+  } else if (layout === 'moldura') {
+    corpo = `<div class="col">${tag}<h1>${titulo}</h1>
+      <div class="moldura" style="background-image:url('${foto}');background-position:${slide.foco || 'center'};height:${slide.altura || (story ? 800 : 560)}px"></div>
+      ${slide.texto ? `<p class="leg">${realce(slide.texto)}</p>` : ''}${botao}</div>`;
+  } else { // cta
+    corpo = `<div class="col centro cta">${lg ? `<img class="logo-g" src="${lg}">` : ''}<div class="fio c"></div>
+      <h1>${titulo || 'Agende sua <strong>avaliação</strong>'}</h1>
+      <div class="botao">${icone('calendario', 40)}<span>WhatsApp <b>${esc(marca.whatsapp)}</b></span></div>
+      <p class="end">${esc(marca.endereco)}</p>${marca.instagram ? `<p class="end">${esc(marca.instagram)}</p>` : ''}</div>`;
+  }
+
+  return `<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:${w}px;height:${h}px;position:relative;overflow:hidden;font-family:Montserrat,sans-serif;color:${CE};
+ background:radial-gradient(120% 80% at 0% 0%,#fff 40%,#F1F2F3 100%)}
+.img{position:absolute;inset:0;background-size:cover}
+.img.lado{left:${story ? 18 : 30}%}
+.veu{position:absolute;inset:0}
+.logo{position:absolute;left:${pad}px;top:${story ? 130 : 70}px;height:${story ? 64 : 58}px;z-index:5}
+.col{position:absolute;left:${pad}px;right:${pad}px;top:${topo + (story ? 100 : 90)}px;z-index:4;display:flex;flex-direction:column}
+.col.centro{align-items:center;text-align:center}
+.col.cta{top:0;bottom:0;justify-content:center}
+.col.baixo{top:auto;bottom:${story ? 260 : 150}px}
+.tag{align-self:flex-start;font-size:22px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:${C};
+ border:2px solid ${C};border-radius:40px;padding:10px 24px;margin-bottom:34px}
+.centro .tag{align-self:center}
+h1{font-weight:300;font-size:${slide.tam || (story ? 66 : 62)}px;line-height:1.12;color:${C};letter-spacing:-1px}
+h1 strong{display:block;font-weight:800;font-size:1.75em;line-height:1.02;color:${CE};letter-spacing:-2px}
+.fio{width:90px;height:5px;border-radius:3px;background:${C};margin:36px 0 34px}
+.fio.c{margin:44px auto}
+p{font-size:30px;line-height:1.5;color:#6E6F72;max-width:540px}
+.leg{margin-top:34px;max-width:none}
+.centro p{max-width:none}
+ul{list-style:none;display:flex;flex-direction:column;gap:22px;margin-top:4px}
+li{display:flex;align-items:center;gap:22px;font-size:29px;font-weight:500;line-height:1.25;color:${CE}}
+.ic{flex:none;width:74px;height:74px;border-radius:50%;background:#fff;border:2px solid ${C};color:${C};display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.botao{margin-top:46px;align-self:flex-start;display:flex;align-items:center;gap:20px;background:${C};color:#fff;border-radius:60px;
+ padding:24px 44px 24px 32px;font-size:30px;font-weight:400;box-shadow:0 14px 30px rgba(78,79,82,.28)}
+.botao em,.botao b{font-style:normal;font-weight:700}
+.bic{display:flex;padding-right:20px;border-right:2px solid rgba(255,255,255,.6)}
+.centro .botao{align-self:center}
+.moldura{position:relative;flex:none;width:100%;margin-top:44px;border-radius:36px;background-size:cover;z-index:3;
+ box-shadow:0 30px 60px rgba(0,0,0,.15)}
+.moldura:after{content:"";position:absolute;inset:-14px;border:2px solid ${C};border-radius:46px;opacity:.35}
+.etq{position:absolute;z-index:6;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;white-space:nowrap;
+ background:${C};color:#fff;border-radius:40px;padding:16px 32px 16px 20px;font-size:28px;font-weight:500;box-shadow:0 12px 26px rgba(0,0,0,.18)}
+.etq i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.3)}
+.logo-g{width:600px}
+.cta h1{font-size:62px}
+.cta .botao{margin-top:56px}
+.end{margin-top:24px;font-size:24px;color:#6E6F72}
+.deco{position:absolute;z-index:2;pointer-events:none}
+.pontos{right:${pad}px;top:${story ? 140 : 76}px;display:grid;grid-template-columns:repeat(5,10px);gap:16px;z-index:5}
+.pontos i{width:8px;height:8px;border-radius:50%;background:${C};opacity:.45}
+.barra{position:absolute;z-index:6;left:${pad}px;right:${pad}px;bottom:${story ? 120 : 48}px;height:64px;border-radius:40px;
+ background:${C};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 34px;font-size:20px;letter-spacing:1.5px}
+.barra b{font-weight:700}
+</style></head><body>
+${corpo}
+<svg class="deco" style="right:-120px;bottom:${story ? 260 : 120}px;width:${Math.round(w*0.75)}px" viewBox="0 0 800 400" fill="none" stroke="${C}" stroke-opacity=".35" stroke-width="2.5"><path d="M0 380 C 260 330, 560 220, 800 20"/><path d="M60 400 C 330 350, 600 250, 820 70"/></svg>
+${layout !== 'cta' ? `<img class="logo" src="${lg}">` : ''}
+${layout !== 'cta' ? `<div class="deco pontos">${'<i></i>'.repeat(15)}</div>` : ''}
+<div class="barra"><span>${esc(marca.rt_cro)}</span><span>${contador ? contador + '  ·  ' : ''}<b>${esc(marca.whatsapp)}</b></span></div>
+</body></html>`;
+}
+
 async function renderizar(browser, slide, opts, saida) {
   const [w, h] = TAM[opts.formato] || TAM.feed;
   const page = await browser.newPage({ viewport: { width: w, height: h } });
-  await page.setContent(html(slide, opts), { waitUntil: 'networkidle', timeout: 20000 }).catch(() => {});
+  await page.setContent((opts.estilo === 'pro' ? htmlPro : html)(slide, opts), { waitUntil: 'networkidle', timeout: 20000 }).catch(() => {});
   await page.evaluate(() => document.fonts.ready);
   const estoura = await page.evaluate(() => document.body.scrollHeight > window.innerHeight + 2);
   fs.mkdirSync(path.dirname(saida), { recursive: true });

@@ -104,7 +104,18 @@ Existe solução *fixa*."},
 Para calendário, entregue também um `CALENDARIO.md` com tabela (data, horário, especialidade, formato, arquivo), as legendas completas e o passo a passo de programação no Meta Business Suite. Confira se o texto combina com a data de publicação (ex.: post de 31/12 não diz "o ano chegou").
 
 
-### Artes "premium" com imagem (estilo dos posts de referência)
+
+### ⭐ Estilo padrão para artes com imagem: `"estilo": "pro"`
+Aprovado pela clínica (referência: posts de clínicas de alto padrão). **Use este por padrão** sempre que a arte tiver imagem:
+fundo branco/claro, imagem com **cores originais** (nunca preto e branco nem véu escuro), título em Montserrat fino com a
+palavra-chave entre `*asteriscos*` grande e em negrito na cor da marca, botão preenchido cinza, ícones, etiquetas,
+curvas e pontinhos decorativos em cinza, barra inferior com RT/CRO e WhatsApp. O cinza da marca vai **só em textos e detalhes**.
+
+Layouts (`"layout"`): `lado` (imagem à direita, texto + lista + botão à esquerda) · `etiquetas` (título centralizado + etiquetas sobre a imagem)
+· `moldura` (foto real em moldura arredondada — ideal para fotos de celular) · `cta` (logo + "Agende sua *avaliação*" + WhatsApp).
+Títulos curtos: até ~20 caracteres antes da palavra destacada. Exemplo completo: `conteudo/artes-pro/posts.json`.
+
+### Artes "premium" com imagem (versão anterior) (estilo dos posts de referência)
 Tipo `destaque`: foto ou render 3D ocupando a arte, com véu degradê na cor da marca para o texto ficar legível, lista de benefícios com ícones, botão "Agende" e etiquetas sobre a imagem.
 
 ```json
