@@ -57,7 +57,7 @@ Recomendações para a equipe aplicar no app (o Claude não altera o perfil):
   ✨ Sorrisos com excelência, cuidados com precisão.
   📲 Agende pelo WhatsApp 👇
   ```
-- **Link:** WhatsApp direto (`wa.me/5548996720077`) ou uma página de links.
+- **Link:** WhatsApp direto (`wa.me/5548996720097`) ou uma página de links.
 - **Destaques:** Implantes · Tratamentos · Equipe · Localização · Dúvidas.
 - **Categoria:** Dentista. Conta **profissional** (necessária para programar e ver estatísticas).
 - Post fixado: os 3 melhores posts de implante.

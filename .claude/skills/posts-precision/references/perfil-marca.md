@@ -6,7 +6,7 @@
 - **Nome:** Precision Centro Odontológico
 - **Instagram:** @precisioncentroodontologico
 - **Slogan:** Sorrisos com excelência, cuidados com precisão.
-- **WhatsApp de agendamento:** (48) 99672-0077
+- **WhatsApp de agendamento:** (48) 99672-0097
 - **Telefone fixo:** (48) 3241-4839
 - **Endereço:** Rua Adhemar da Silva, 766 – sala 2 · CEP 88101-090 · Kobrasol · São José/SC
 - **Horário de atendimento:** [PREENCHER]

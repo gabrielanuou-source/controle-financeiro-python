@@ -37,7 +37,7 @@ Arraste para o lado e conheça cada especialidade.
 
 E amanhã começa aqui no perfil a nossa série especial sobre implantes dentários. Ative as notificações para não perder! 🔔
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 📍 Rua Adhemar da Silva, 766 – sala 2 · Kobrasol · São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
@@ -68,7 +68,7 @@ Sem preço, promoção ou promessa de resultado. "Especialidades" se refere às 
 
 **Story 3 — 18h45 · Repost + Agende**
 - Primeiro, compartilhe o carrossel novo no story (botão de avião ✈️ → "Adicionar ao story").
-- Depois suba `story-3-agende.png` e adicione a figurinha **"Link"** → `https://wa.me/5548996720077`, com o texto *Agendar pelo WhatsApp*.
+- Depois suba `story-3-agende.png` e adicione a figurinha **"Link"** → `https://wa.me/5548996720097`, com o texto *Agendar pelo WhatsApp*.
 
 Depois, salve os stories nos **Destaques**: Story 3 em "Agende" e Story 1 em "Implantes".
 

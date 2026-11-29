@@ -40,7 +40,7 @@ O implante substitui a raiz do dente perdido e, sobre ele, é instalada uma coro
 
 O resultado: mais firmeza para mastigar, falar e sorrir — sem precisar remover para limpar. ✨
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 📍 Kobrasol · São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
@@ -56,7 +56,7 @@ Ela inclui limpeza, revisão e diagnóstico precoce — quando o tratamento cost
 
 A recomendação geral é a cada 6 meses, ou no intervalo que seu dentista indicar. 📅
 
-📲 (48) 99672-0077 · Kobrasol, São José/SC
+📲 (48) 99672-0097 · Kobrasol, São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -71,7 +71,7 @@ Arraste para o lado e veja as respostas para as dúvidas que mais ouvimos no con
 
 Ficou com alguma pergunta? Deixe aqui nos comentários que a gente responde. 💬
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -84,7 +84,7 @@ Aparelho ortodôntico tem idade? 😁
 
 Não! Cada vez mais adultos fazem tratamento ortodôntico — e os benefícios vão além da estética: dentes alinhados facilitam a higiene e equilibram a mordida.
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -101,7 +101,7 @@ Como funciona o implante dentário? Em 3 etapas: 🦷
 
 Cada caso tem seu tempo, definido no planejamento com o dentista.
 
-📲 (48) 99672-0077 · Kobrasol, São José/SC
+📲 (48) 99672-0097 · Kobrasol, São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -114,7 +114,7 @@ Prótese dentária com função e naturalidade em cada detalhe. ✨
 
 Nossas próteses são planejadas para o seu sorriso e o seu dia a dia — para você comer, falar e sorrir com conforto.
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -129,7 +129,7 @@ Alguns sinais merecem atenção: sensibilidade que demora a passar, dor ao masti
 
 Arraste para ver 👉 e, na dúvida, procure uma avaliação.
 
-📲 (48) 99672-0077
+📲 (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -144,7 +144,7 @@ Quando um dente é perdido, o osso daquela região tende a reabsorver e os dente
 
 Repor o dente é cuidar também do restante do sorriso.
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -159,7 +159,7 @@ A prótese removível se apoia na gengiva e nos dentes. A prótese sobre implant
 
 A melhor opção depende do seu caso — e é isso que a avaliação mostra. 😉
 
-📲 (48) 99672-0077 · Kobrasol, São José/SC
+📲 (48) 99672-0097 · Kobrasol, São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -172,7 +172,7 @@ Ortodontia: um sorriso alinhado é também um sorriso saudável. 😁
 
 Ortodontia para todas as idades, com acompanhamento próximo em cada etapa.
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -200,7 +200,7 @@ Ela fica presa aos implantes e oferece mais firmeza para comer, falar e sorrir �
 
 Comece 2027 com uma avaliação. 📅
 
-📲 (48) 99672-0077 · Kobrasol, São José/SC
+📲 (48) 99672-0097 · Kobrasol, São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 

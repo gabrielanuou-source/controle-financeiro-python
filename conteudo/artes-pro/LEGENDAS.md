@@ -17,7 +17,7 @@ Implante dentário no Kobrasol, em São José: volte a sorrir com confiança. �
 
 O implante repõe o dente perdido de forma fixa, com mais segurança para mastigar e aparência natural, sem precisar remover para limpar.
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 📍 Rua Adhemar da Silva, 766 – sala 2 · Kobrasol · São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
@@ -38,7 +38,7 @@ Quais são os benefícios do implante dentário? 🦷
 
 Cada caso é avaliado individualmente. Venha conversar com a nossa equipe no Kobrasol.
 
-📲 (48) 99672-0077
+📲 (48) 99672-0097
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -53,7 +53,7 @@ Dentista em São José com atendimento próximo, em cada etapa do tratamento. �
 
 Na Precision, cada paciente é acompanhado de perto, do planejamento ao resultado.
 
-📲 Agende sua avaliação: (48) 99672-0077
+📲 Agende sua avaliação: (48) 99672-0097
 📍 Kobrasol · São José/SC
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
@@ -70,7 +70,7 @@ Venha conhecer a Precision Centro Odontológico, no coração do Kobrasol, em S�
 Arraste para o lado 👉 e conheça a nossa recepção e o nosso consultório: um espaço pensado para o seu conforto.
 
 📍 Rua Adhemar da Silva, 766 – sala 2 · Kobrasol · São José/SC
-📲 (48) 99672-0077 | ☎️ (48) 3241-4839
+📲 (48) 99672-0097 | ☎️ (48) 3241-4839
 
 Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 
@@ -81,7 +81,7 @@ Precision Centro Odontológico | RT: Dyrceu Werlich – CRO-SC 6912
 ---
 
 ## Stories
-- **Story 1 — "Perdeu um dente? Existe solução fixa":** adicione a figurinha **Link** → `https://wa.me/5548996720077` em cima do botão "Agende pelo WhatsApp".
+- **Story 1 — "Perdeu um dente? Existe solução fixa":** adicione a figurinha **Link** → `https://wa.me/5548996720097` em cima do botão "Agende pelo WhatsApp".
 - **Story 2 — "Por que escolher o implante?":** adicione uma figurinha de **Enquete**: "Você sabia disso? Sim / Não".
 - **Story 3 — "Esperamos por você":** figurinha **Link** do WhatsApp e figurinha de **Localização** (Precision Centro Odontológico).
 
