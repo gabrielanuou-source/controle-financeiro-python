@@ -103,6 +103,23 @@ Existe solução *fixa*."},
 
 Para calendário, entregue também um `CALENDARIO.md` com tabela (data, horário, especialidade, formato, arquivo), as legendas completas e o passo a passo de programação no Meta Business Suite. Confira se o texto combina com a data de publicação (ex.: post de 31/12 não diz "o ano chegou").
 
+
+### Artes "premium" com imagem (estilo dos posts de referência)
+Tipo `destaque`: foto ou render 3D ocupando a arte, com véu degradê na cor da marca para o texto ficar legível, lista de benefícios com ícones, botão "Agende" e etiquetas sobre a imagem.
+
+```json
+{"tipo":"destaque","imagem":"../imagens/implante-3d.jpg","veu":"esquerda","foco":"70% center",
+ "tag":"Implante dentário","titulo":"Volte a *sorrir* com confiança.",
+ "lista":[{"icone":"dente","texto":"Mais segurança para mastigar"},{"icone":"sorriso","texto":"Aparência natural"}],
+ "botao":"Agende sua *avaliação*",
+ "etiquetas":[{"texto":"Preserva o osso","x":30,"y":63}]}
+```
+- `veu`: `esquerda` (texto à esquerda), `baixo`, `cima` ou `nenhum`. `posicao`: `topo`/`centro`/`base` para forçar onde fica o texto.
+- Ícones: `dente`, `sorriso`, `escudo`, `check`, `relogio`, `osso`, `calendario`.
+- `imagem` é relativa à pasta do posts.json. Use imagem em alta resolução (mín. 1080 px de largura); miniatura fica borrada.
+- Imagens: renders 3D de dente/implante gerados por IA são ok (ilustrativos). **Foto de consultório, equipe ou paciente deve ser real da Precision** — imagem de IA apresentada como "nossa clínica" engana o paciente (e o Instagram marca conteúdo de IA). Nunca use foto de IA como "antes e depois".
+- Gerar imagem pelo Canva (`generate-image`): ele não libera o arquivo em alta por aqui — peça para a pessoa abrir o link "Open generated image", baixar e enviar o arquivo.
+
 Para artes mais elaboradas (com foto, logo real, várias camadas), sugira montar no Canva usando o texto desta skill; se o conector do Canva estiver disponível, ofereça criar por lá.
 
 ## Exemplo completo
