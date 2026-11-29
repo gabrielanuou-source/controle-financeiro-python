@@ -1,0 +1,16 @@
+{ "posts": [
+ { "id": "feed-especialidades", "estilo": "escuro", "formato": "feed", "slides": [
+   {"tipo":"capa","tag":"Precision Centro Odontológico","titulo":"Cuidado completo para o seu *sorriso*.","texto":"Conheça nossas especialidades."},
+   {"tipo":"conteudo","num":"01","titulo":"*Implantes*","texto":"Reposição fixa de dentes perdidos."},
+   {"tipo":"conteudo","num":"02","titulo":"*Prótese*","texto":"Função e naturalidade para o dia a dia."},
+   {"tipo":"conteudo","num":"03","titulo":"*Ortodontia*","texto":"Sorriso alinhado, em qualquer idade."},
+   {"tipo":"conteudo","num":"04","titulo":"*Endodontia*","texto":"Tratamento de canal com cuidado e precisão."},
+   {"tipo":"conteudo","num":"05","titulo":"Clínico *geral*","texto":"Prevenção, limpeza e acompanhamento."},
+   {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] },
+ { "id": "story-1-serie-implantes", "estilo": "escuro", "formato": "story", "slides": [
+   {"tipo":"capa","tag":"A partir de amanhã","titulo":"Série especial sobre *implantes*.","texto":"Tudo o que você quer saber, toda semana aqui no perfil."} ] },
+ { "id": "story-2-caixinha", "estilo": "claro", "formato": "story", "slides": [
+   {"tipo":"capa","tag":"Caixinha de perguntas","titulo":"Qual é a sua *dúvida* sobre implante dentário?","texto":"Responda aqui embaixo ↓"} ] },
+ { "id": "story-3-agende", "estilo": "escuro", "formato": "story", "slides": [
+   {"tipo":"cta","titulo":"Agende sua *avaliação*"} ] }
+]}
