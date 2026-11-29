@@ -62,26 +62,65 @@
       {
        "texto": "Conforto no dia a dia",
        "x": 72,
-       "y": 88
+       "y": 84
       }
      ]
     }
    ]
   },
   {
-   "id": "feed-3-consultorio",
+   "id": "feed-3-atendimento",
    "estilo": "escuro",
    "formato": "feed",
    "slides": [
     {
      "tipo": "destaque",
-     "imagem": "../imagens/consultorio.jpg",
+     "imagem": "../imagens/real-atendimento.jpg",
      "veu": "baixo",
-     "foco": "center",
+     "foco": "40% 30%",
      "tag": "Kobrasol · São José",
      "titulo": "Seu sorriso merece *precisão*.",
-     "texto": "Implantes, próteses, ortodontia, endodontia e clínico geral.",
-     "botao": "Agende sua *avaliação*"
+     "texto": "Cuidado de perto, em cada etapa do tratamento.",
+     "botao": "Agende sua *avaliação*",
+     "filtro": "pb"
+    }
+   ]
+  },
+  {
+   "id": "feed-4-conheca-a-precision",
+   "estilo": "escuro",
+   "formato": "feed",
+   "slides": [
+    {
+     "tipo": "destaque",
+     "imagem": "../imagens/real-fachada.jpg",
+     "moldura": true,
+     "filtro": "pb",
+     "tag": "Kobrasol · São José",
+     "titulo": "Venha conhecer a *Precision*.",
+     "texto": "Rua Adhemar da Silva, 766 – sala 2"
+    },
+    {
+     "tipo": "destaque",
+     "imagem": "../imagens/real-recepcao.jpg",
+     "filtro": "pb",
+     "veu": "baixo",
+     "foco": "center 60%",
+     "tag": "Recepção",
+     "titulo": "Um ambiente pensado para o seu *conforto*."
+    },
+    {
+     "tipo": "destaque",
+     "imagem": "../imagens/real-consultorio.jpg",
+     "filtro": "pb",
+     "veu": "baixo",
+     "foco": "center 45%",
+     "tag": "Consultório",
+     "titulo": "Estrutura completa para cuidar do seu *sorriso*."
+    },
+    {
+     "tipo": "cta",
+     "titulo": "Agende sua *avaliação*"
     }
    ]
   },
@@ -129,6 +168,23 @@
        "texto": "Aparência natural"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "story-3-esperamos-voce",
+   "estilo": "escuro",
+   "formato": "story",
+   "slides": [
+    {
+     "tipo": "destaque",
+     "imagem": "../imagens/real-recepcao.jpg",
+     "filtro": "pb",
+     "veu": "cima",
+     "foco": "center",
+     "tag": "Kobrasol · São José",
+     "titulo": "Esperamos por *você*.",
+     "botao": "Agende pelo *WhatsApp*"
     }
    ]
   }

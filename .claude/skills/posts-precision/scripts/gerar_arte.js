@@ -81,7 +81,9 @@ function html(slide, { estilo, formato, idx, total, base }) {
   const gradVeu = { esquerda: `linear-gradient(90deg, ${corVeu} 0%, ${corVeu}F2 34%, ${corVeu}00 68%)`,
     baixo: `linear-gradient(0deg, ${corVeu} 0%, ${corVeu}EE 38%, ${corVeu}00 70%)`,
     cima: `linear-gradient(180deg, ${corVeu} 0%, ${corVeu}EE 34%, ${corVeu}00 62%)`, nenhum: 'none' }[veu];
-  const camadaFoto = foto ? `<div class="foto" style="background-image:url('${foto}');background-position:${slide.foco || 'center'}"></div><div class="veu" style="background:${gradVeu}"></div><div class="veu" style="background:linear-gradient(180deg, ${corVeu}${escuro ? 'D9' : 'CC'} 0%, ${corVeu}00 ${h === 1920 ? 16 : 20}%)"></div>` : '';
+  const filtro = slide.filtro === 'pb' ? 'filter:grayscale(1) contrast(1.06) brightness(1.03);' : '';
+  const moldura = foto && slide.moldura;
+  const camadaFoto = foto && !moldura ? `<div class="foto" style="background-image:url('${foto}');background-position:${slide.foco || 'center'};${filtro}"></div><div class="veu" style="background:${gradVeu}"></div><div class="veu" style="background:linear-gradient(180deg, ${corVeu}${escuro ? 'D9' : 'CC'} 0%, ${corVeu}00 ${h === 1920 ? 16 : 20}%)"></div>` : '';
   const lista = (slide.lista || []).map(it => {
     const [ic, tx] = typeof it === 'string' ? ['check', it] : [it.icone, it.texto];
     return `<li><span class="ic">${icone(ic)}</span><span>${realce(tx)}</span></li>`;
@@ -91,7 +93,14 @@ function html(slide, { estilo, formato, idx, total, base }) {
     `<div class="etq" style="left:${e.x}%;top:${e.y}%"><i></i>${esc(e.texto)}</div>`).join('');
 
   let meio;
-  if (foto || slide.tipo === 'destaque') {
+  if (moldura) {
+    meio = `<div class="meio rico" style="justify-content:center">
+      ${slide.tag ? `<span class="tag">${esc(slide.tag)}</span>` : ''}
+      <h1 style="font-size:${slide.tam || 84}px">${realce(t)}</h1>
+      <div class="moldura" style="background-image:url('${foto}');background-position:${slide.foco || 'center'};${filtro}"></div>
+      ${slide.texto ? `<p>${realce(slide.texto)}</p>` : ''}
+      ${botao}</div>`;
+  } else if (foto || slide.tipo === 'destaque') {
     const pos = slide.posicao || (veu === 'baixo' ? 'base' : veu === 'cima' ? 'topo' : 'centro');
     const just = { base: 'flex-end', topo: 'flex-start', centro: 'center' }[pos];
     meio = `<div class="meio rico" style="justify-content:${just};padding-top:${pos === 'topo' ? (h === 1920 ? 90 : 60) : 0}px;max-width:${veu === 'esquerda' ? '56%' : '100%'}">
@@ -142,6 +151,7 @@ p{font-size:34px;line-height:1.5;color:${sub};max-width:820px}
 .mini{margin-top:18px;font-size:23px;letter-spacing:1px}
 .foto{position:absolute;inset:0;background-size:cover}
 .veu{position:absolute;inset:0}
+.moldura{width:100%;aspect-ratio:16/9;border-radius:28px;background-size:cover;margin:56px 0 44px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
 .topo,.meio,.rodape{position:relative;z-index:2}
 .rico p{font-size:30px;max-width:520px}
 .lista{list-style:none;padding:0;margin:0 0 8px;display:flex;flex-direction:column;gap:26px}
@@ -158,7 +168,7 @@ p{font-size:34px;line-height:1.5;color:${sub};max-width:820px}
 .rodape{display:flex;justify-content:space-between;font-size:20px;letter-spacing:6px;text-transform:uppercase;color:${sub}}
 </style></head><body>
 ${camadaFoto}
-${foto ? '' : curva(txt)}
+${foto && !moldura ? '' : curva(txt)}
 ${topo}
 ${meio}
 <div class="rodape"><span>${esc(marca.rt_cro || marca.cidade)}</span><span>${contador}</span></div>
