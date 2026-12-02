@@ -1,0 +1,6 @@
+{ "posts": [
+ { "id": "story-recesso-fim-de-ano", "estilo": "pro", "formato": "story", "slides": [
+   {"layout":"aviso","tag":"Aviso importante","titulo":"Recesso de *fim de ano*",
+    "cartoes":[{"icone":"calendario","rotulo":"Recesso a partir de","valor":"18 de dezembro"},{"icone":"sorriso","rotulo":"Retornamos em","valor":"Janeiro de 2027"}],
+    "texto":"Agradecemos a confiança neste ano.\nBoas festas e um 2027 cheio de sorrisos! ✨"} ] }
+]}

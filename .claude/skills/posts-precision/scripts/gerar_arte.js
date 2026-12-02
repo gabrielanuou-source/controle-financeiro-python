@@ -214,6 +214,12 @@ function htmlPro(slide, { formato, idx, total, base }) {
     corpo = `<div class="col">${tag}<h1>${titulo}</h1>
       <div class="moldura" style="background-image:url('${foto}');background-position:${slide.foco || 'center'};height:${slide.altura || (story ? 800 : 560)}px"></div>
       ${slide.texto ? `<p class="leg">${realce(slide.texto)}</p>` : ''}${botao}</div>`;
+  } else if (layout === 'aviso') {
+    const cards = (slide.cartoes || []).map(c => `<div class="card"><span class="ic">${icone(c.icone || 'calendario', 40)}</span>
+      <div><small>${esc(c.rotulo)}</small><b>${esc(c.valor)}</b></div></div>`).join('');
+    corpo = `<div class="col centro cta">${tag}<h1>${titulo}</h1><div class="fio c"></div>
+      <div class="cards">${cards}</div>
+      ${slide.texto ? `<p class="leg">${realce(slide.texto)}</p>` : ''}${botao}</div>`;
   } else { // cta
     corpo = `<div class="col centro cta">${lg ? `<img class="logo-g" src="${lg}">` : ''}<div class="fio c"></div>
       <h1>${titulo || 'Agende sua <strong>avaliação</strong>'}</h1>
@@ -260,6 +266,11 @@ li{display:flex;align-items:center;gap:22px;font-size:29px;font-weight:500;line-
  background:${C};color:#fff;border-radius:40px;padding:16px 32px 16px 20px;font-size:28px;font-weight:500;box-shadow:0 12px 26px rgba(0,0,0,.18)}
 .etq i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.3)}
 .logo-g{width:600px}
+.cards{display:flex;flex-direction:column;gap:26px;width:100%;margin-top:10px}
+.card{display:flex;align-items:center;gap:28px;text-align:left;background:#fff;border-radius:28px;padding:30px 36px;
+ border:2px solid #E4E5E6;box-shadow:0 16px 36px rgba(0,0,0,.06)}
+.card small{display:block;font-size:24px;font-weight:500;letter-spacing:3px;text-transform:uppercase;color:${C}}
+.card b{display:block;font-size:52px;font-weight:800;color:${CE};letter-spacing:-1px;margin-top:6px}
 .cta h1{font-size:62px}
 .cta .botao{margin-top:56px}
 .end{margin-top:24px;font-size:24px;color:#6E6F72}
